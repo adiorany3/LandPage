@@ -1113,6 +1113,11 @@ body:has(.blog-ticker) .top-button { bottom: calc(76px + env(safe-area-inset-bot
   .contact-links { grid-template-columns: 1fr; }
   .contact-status { white-space: normal; }
 }
+.donation-section { text-align: center; }
+.donation-card { display: grid; justify-items: center; gap: 24px; padding: 40px 24px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.donation-section .section-heading { max-width: 680px; }
+.donation-qr { width: min(100%, 360px); height: auto; border-radius: 16px; }
+
 /* Sticky glass note for the journal heading; keep livestock news heading unchanged. */
 .journal-note {
   position: relative;

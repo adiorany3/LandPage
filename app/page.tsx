@@ -369,6 +369,17 @@ export default async function HomePage() {
             </div>
           </RevealOnScroll>
         </section>
+
+        <section className="section donation-section" id="donasi" aria-labelledby="donasi-title">
+          <RevealOnScroll className="donation-card">
+            <div className="section-heading">
+              <p className="eyebrow">DONASI / DUKUNGAN</p>
+              <h2 id="donasi-title">Dukung pengembangan website ini.</h2>
+              <p>Untuk pengembangan website ini bersama, kami menerima donasi sebesar apapun dari Anda.</p>
+            </div>
+            <Image className="donation-qr" src="/pic/donasi.jpg" alt="QR donasi" width={904} height={1280} />
+          </RevealOnScroll>
+        </section>
       </main>
 
       {blogPosts.length > 0 && (
